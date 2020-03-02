@@ -45,3 +45,9 @@ For linking to the section where the `sectionid` is ‘header’ the result woul
 ```markdown
 {% include link id="header" %}
 ```
+
+## Including images
+
+```markdown
+{% include figure img="modules/cmn/K543_m1-3_exc.png" caption="Shared stems" %}
+```
