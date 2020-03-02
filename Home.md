@@ -9,7 +9,7 @@ The MEI Guidelines are basically maintained in Markdown-Syntax. Nevertheless som
 XML code examples are maintained in separate XML files. In order to include a file's contents at a specific location use the following code:
 
 ```markdown
-{% include mei example="FODLER/FILENAME.xml" valid="" %}
+{% include mei example="FOLDER/FILENAME.xml" valid="" %}
 ```
 
 e.g.
