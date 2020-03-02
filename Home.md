@@ -19,3 +19,29 @@ e.g.
 ```
 
 The result can be seen at e.g.: https://music-encoding.org/guidelines/v4/content/shared.html
+
+## Linking to other Sections
+
+If you want to link to another section of the MEI Guidelines please locate the corresponding file and retrieve its  `sectionid` from the markdown header, e.g.:
+
+```markdown
+---
+layout: sidebar
+sidebar: s1
+version: "v4"
+title: "The MEI Header"
+sectionid: "header"
+---
+```
+
+Now in order to insert a link into your document use the following code template:
+
+```markdown
+{% include link id="SECTIONID" %}
+```
+
+For linking to the section where the `sectionid` is ‘header’ the result would be the following:
+
+```markdown
+{% include link id="header" %}
+```
